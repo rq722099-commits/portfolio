@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rehan portfolio</title>
+<style>
+    .mylogo{
+    max-width: 150px;
+    height: 150;
+    border-radius: 50%;
+    object-fit: cover;
+}
+    section{
+    padding: 30px;
+    margin: 10px;
+}
+    
+   #aboutme{background-color: aqua;}
+#myhobby{background-color: rgb(241, 111, 111);}
+#progress{background-color: rgb(0, 255, 170);}
+#myform{background-color: rgb(19, 193, 190);}
+#details{background-color: lightcyan;}
+#mytable{background-color: burlywood;}
+
+#myform form{ max-width: 400px; margin: 0 auto;}
+
+#myform input,
+#myform textarea,
+#myform select{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+.form-outer{ display: flex;}
+.navbar{
+    text-align: center;
+    background-color: lightblue;
+    padding: 15px;
+}
+.navbar a{
+    display: block;
+    margin: 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 10px;
+    color: aliceblue;
+    align-items:center ;
+}
+.inner-nav{
+    display: flex;
+    gap: 10px;
+}
+.inner-nav{
+    color: white;
+    text-decoration: none;
+}
+.my-cards{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+.my-cards .card{
+    background-color: black;
+    color: wheat;
+    padding: 20px;
+    border-radius: 10px;
+}
+@media(max-width:768px){
+    .my-cards{
+        flex-direction: column;
+    }
+}
+.navbar{
+    flex-direction:column;
+}
+.outer-form {
+    flex-direction: column;
+}
+</style>
+
+<style>
+   h1{font-size: 30px;  text-align: center;}
+   h3{font-size: 20px; }
+</style>
+
+<body>
+   
+    <nav class="navbar">
+       <img class="mylogo" src="https://www.biyanicolleges.org/wp-content/uploads/2024/03/cropped-cropped-logo-1-1024x273.png.webp" alt="My logo image">
+         <div class="inner-nav"></div>
+       <br> <a href="#myhobby" target="">my hobby</a>
+        <br><a href="https://www.biyanicolleges.org/chatbot.html">college</a><br>
+        <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://excel.cloud.microsoft/en-us/&ved=2ahUKEwjK4-GcpPyTAxWm_aACHa7pHJwQFnoECBEQAQ&usg=AOvVaw2WaUYiba40Irs38qEr-7Ko">about us </a><br>
+<a href="#myform">contect me</a></div>
+   </nav> 
+    <section  id="aboutme" class="myclass" >
+<h1><i>my name is rehan qureshi.</i></h1>
+<div class="my-cards">
+    <div class="card">
+<h2>my name is 😍rehan qureshi😍.</h2>
+<h3>i am student bca 2nd sem.</h3>
+<h4>gaming  .</h4>
+<h5>sports .</h5>
+    </div>
+    <div class="card">
+<h6>coding my stretrgy.</h6>
+<p> i am from jobner and my college name is  BIYANI college. </p>
+<h3>"I study at Biyani College, and I have a strong interest in cybersecurity and ethical hacking. I really
+     enjoy learning about hacking."
+</h3></div></div>
+</section>
+
+<section id="myhobby" class="myclass">
+    <h1>my hobby </h1>
+    <div class="my-cards">
+        <div class="card">
+    <h3>My hobby is using computers and learning new technology. 
+        I like to learn about operating systems, HTML, and basic 
+        computer skills. In my free time, I enjoy practicing coding 
+        and exploring new software. This hobby helps me increase my 
+        knowledge and improve my technical skills.</div>
+        <div class="card">
+         It is both useful and interesting for my future career.</h3>
+         <p>My hobby is using computers and learning new technology.
+I enjoy practicing coding and exploring new software 
+in my free time.
+This hobby helps me improve my knowledge and skills.</p>
+</div></div>
+</section>
+
+<section  id="progress">
+    <div class="my-cards">
+        <div class="card">
+    <label>my html progreges</label>
+    <progress value="80" max="100"></progress></div>
+<br>
+<div class="card">
+    <label>myb course progress</label>
+    <meter value="7" min="3" max="10" low="4" high="7"></meter>
+    </div></div>
+</section>
+
+<section id="myform">
+    <h1>contect us</h1>
+    <div class="form-outer">
+<div class="my-detalis">
+    <h3>my email</h3>
+    <p>rq722099@gmail.com</p>
+    <h3>my contect</h3>
+    <p>7220993757</p>
+</div>
+  <section id="myform"> </section>
+    <form id="myforms">
+         <b>Name:<input id="name" type="text" name="text" placeholder="Your name">
+         <br>Email: <input id="email" type="email" name="email" placeholder="Your email"><br>
+         <br>password:<input id="password"type="password" name="password" placeholder="password"><br>
+         gender :
+         <input type="radio" name="gender">male
+         <input type="radio" name="gender">female
+         <br>hobby:<br>
+         <input type="checkbox">hacking
+         <input type="checkbox"> codding
+         <br><textarea rows="5" id="textarea" placeholder="Your message"></textarea></b>
+         
+         <select>
+<option>1st yesr</option>
+<option>2nd year</option>
+<option>3rd year</option>
+         </select>
+         <input list="safari" id="mylist" placeholder="select or type....">
+         <datalist id="safari">
+            <option>1st yesr</option>
+           <option>2nd year</option>
+           <option>3rd year</option>
+         </datalist>
+         <input type="color" name="color">
+         <br>
+         <input type="date" name="date" width="">
+         <br>
+         <input type="range" value="80" max="100">
+        <br> <input type="submit" value="submit">
+    </form>
+    </div>
+</section>
+
+    
+
+<section id="details">
+    <details>
+        <summary>
+            i have a secrate
+        </summary>
+        <p>i can solve the rubik's cube in a minute.</p> </details>
+    </section>
+
+    <section id="mytable">
+        <h1>my table</h1>
+        <table border="1">
+            <thead>
+                <tr>
+                <th>sr.no</th>
+                <th>Name</th>
+                <th>subject</th>
+                <th>hobby</th>
+                <th>progress</th>
+                <th>meter</th>
+            </thead>
+            <tr>
+            <tbody>
+                <tr>
+                <td>101</td>
+                <td>😍rehan</td>
+                <td>BCA</td>
+            <td>codding</td>
+   <td> <progress value="80" max="100"></progress></td>
+<td> <meter value="7" min="3" max="10" low="4" high="7"></meter></td></tr>
+                <tr>
+                    <td>102</td>
+                    <td>rehan</td>
+                    <td>BCA</td>
+                    <td>hacking</td>
+                   <td> <progress value="50" max="100"></progress></td>
+                   <td> <meter value="5" min="3" max="10" low="4" high="7"></meter></td>
+                    </tr>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+<section style="background-color: aqua;">
+    <audio controls>
+        <source src="beran.mp3"
+        type="audio/mp3">
+    </audio><br> 
+    </section>
+    <section style="background-color: rgb(228, 121, 121);">
+    <video loop controls muted style="width: 20%; padding: 40px 30px; size: 30%;">
+   <source src="vedio14.mp4"  type="video/mp4">
+    </video>
+    </section>
+<input id="mytitle" type="text" name="text" placeholder="enter your text here....">
+<button onclick="changetext()">click to transform</button>
+<p id="showquote"></p>
+<script>
+    let myform =document.getElementById("myform");
+    myform.addEventListener("submit",function(event) {
+        event.preventDefault();
+        let myname=document.getElementById("name");
+        let myemail=document.getElementById("email");
+        let myTextArea=document.getElementById("textarea");
+
+
+        let namevalue=myname.value;
+        let emailvalue=myemail.value; 
+        let textareavalue=myTextArea.value;
+        if(namevalue ==="" || emailvalue==="" || emailvalue==="" || textareavalue==="" ){
+            alert("enter name first");
+        }
+        else{
+            alert("success!!");
+        }
+    }   );
+</script>
+</body>
+
+</head>
+
+</html>
